@@ -4,8 +4,7 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
-```
+
 
 ## Improved prompt (after)
 ```
